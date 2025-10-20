@@ -1,0 +1,26 @@
+
+.card {
+    width: 250px;
+    break-inside: avoid;
+    height: fit-content;
+    background-color: white;
+    border-radius: 1em;
+    justify-content: start;
+    gap: 0.4em;
+    align-items: flex-start;
+    padding: 1em 1.5em;
+    transition: all 0.5s ease;
+    box-shadow: var(--box-shadow);
+    cursor: default;
+}
+
+
+
+
+.card:hover {
+    background: var(--primary-color);
+}
+
+.card-body {
+    text-align: justify;
+}

@@ -1,0 +1,14 @@
+:root {
+    --box-shadow: 5px 5px 1px;
+    --border-radius: 5px;
+    --option-height: 40px;
+    --option-width: 190px;
+    --option-max-width: 200px;
+
+
+
+
+    --primary-color: #AEE8B0;
+    --secondary-color: #E8AEE6;
+    --third-color: #E6E8AE;
+}

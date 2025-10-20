@@ -1,0 +1,9 @@
+.select {
+    width: var(--option-width);
+    max-width: var(--option-width);
+    height: 40px;
+    border-radius: var(--border-radius);
+    border: none;
+    outline: none;
+    box-shadow: var(--box-shadow);
+}

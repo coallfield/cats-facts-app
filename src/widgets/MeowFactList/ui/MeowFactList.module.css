@@ -1,0 +1,9 @@
+
+.meowFactList {
+    column-count: 3;
+    column-gap: 16px;
+
+}
+.meowFactList > * {
+    margin-bottom: 15px;
+}
