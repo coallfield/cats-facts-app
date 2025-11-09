@@ -27,7 +27,7 @@ export const MeowProvider = ({ children }: Props) => {
     )
 }
 
-export const useMeow = () => {
+export const useMeowContext = () => {
     const context = useContext(MeowContext)
     if (!context) throw new Error('useMeow must be used within a MeowProvider')
     return context

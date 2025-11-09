@@ -1,12 +1,12 @@
 import { AppSelect } from '@/shared/ui/Select/AppSelect.tsx'
-import { useMeow } from '@/app/providers/MeowContext'
+import { useMeowContext } from '@/app/providers/MeowContext'
 import {
     MeowFactLanguages,
     type TypeMeowFactLanguage,
 } from '@/shared/config/languages'
 
 export const MeowFactLanguage = () => {
-    const { language, setLanguage } = useMeow()
+    const { language, setLanguage } = useMeowContext()
 
     return (
         <AppSelect<TypeMeowFactLanguage>

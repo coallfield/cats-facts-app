@@ -1,8 +1,8 @@
 import { AppInput } from '@/shared/ui/Input/AppInput'
-import { useMeow } from '@/app/providers/MeowContext'
+import { useMeowContext } from '@/app/providers/MeowContext'
 
 export const MeowFactsCountInput = () => {
-    const { count, setCount } = useMeow()
+    const { count, setCount } = useMeowContext()
 
     return (
         <AppInput
